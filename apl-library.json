@@ -3,7 +3,7 @@
  "package": "smurff",
  "version": "1.0.0",
  "title": "مكتبة smurff للغة APL",
- "description": "مكتبة smurff للغة APL. كلمات عربية للغة APL تلف حزمة smurff.",
+ "description": "تحليل المصفوفات بطرق بايزية بأسماء عربية: التدريب والتنبؤ.",
  "entry": "smurff_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
